@@ -9,16 +9,16 @@ waterBtn.addEventListener("click", () => {
   // Plant animation
   plant.classList.add("watered");
 
-  // Change message
+  // Changes message
   message.textContent = "The plant is happy 💧🌿";
 
-  // Optional: swap image
+  // Swaps image
   if (!watered) {
     plant.src = "assets/plant-watered.png";
     watered = true;
   }
 
-  // Remove animation after a short time
+  // Removes animation after a short time
   setTimeout(() => {
     plant.classList.remove("watered");
   }, 300);
